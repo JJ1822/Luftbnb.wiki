@@ -1,4 +1,4 @@
-`{
+{
     "mockup": {
         "controls": {
             "control": [
@@ -298,4 +298,4 @@
         "measuredH": "670",
         "version": "1.0"
     }
-}`
+}

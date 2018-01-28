@@ -1,1 +1,1 @@
-![](file:///Users/jayjohnson/Desktop/New%20Project/Root%20Page.png)
+[](file:///Users/jayjohnson/Desktop/New%20Project/Root%20Page.png)

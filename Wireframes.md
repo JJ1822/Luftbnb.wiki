@@ -1,1 +1,1 @@
-wf
+![](/Users/jayjohnson/Desktop/Luftbnb/app/assets/images/Become Host Page.png)

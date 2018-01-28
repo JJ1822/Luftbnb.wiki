@@ -1,1 +1,1 @@
-![](/Users/jayjohnson/Desktop/Luftbnb/app/assets/images/Become Host Page.png)
+![](https://github.com/JJ1822/Luftbnb/blob/master/app/assets/images/Root%20Page.png)

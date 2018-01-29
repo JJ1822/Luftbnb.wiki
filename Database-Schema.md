@@ -25,7 +25,7 @@
 |```price```|integer|not null|
 |```description```|string|not null|
 |```amenities```|string|not null|
-|```num_guest```|integer|not null|
+|```num_guests```|integer|not null|
 |```num_beds```|integer|not null|
 |```num_bedrooms```|integer|not null|
 |```num_guest```|integer|not null|

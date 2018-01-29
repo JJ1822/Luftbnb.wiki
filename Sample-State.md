@@ -1,5 +1,6 @@
 # Proposed Sample State
 
+```js
 
 {
   entities: {
@@ -64,3 +65,5 @@
     }
   }
 }
+
+```

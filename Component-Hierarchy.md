@@ -15,15 +15,25 @@
         - Trips
         -SessionButtonsContainer + SessionButtons
             -State: session
+## Session
+
+* SessionFormContainer + SessionForm
+    + modals
+        - Sign up
+        - Sign In
 ## Spots
 
 * Spots 
 
     + SpotsIndexContainer + SpotsIndex
+        - SpotIndexItem
     + SpotsShowContainer + SpotShow
+        - Host
         - Amenities 
         - Review
         - Rental Request
+    + SpotFormContainer + SpotForm
+
 ## Trips
 
 * Trips

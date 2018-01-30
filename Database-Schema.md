@@ -44,11 +44,14 @@
 |```author_id```|integer|not null, indexed|
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
-# Rentals
+# Spot Rental Requests
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
 |```spot_id```|integer|not null, indexed|
-|```author_id```|integer|not null, indexed|
+|```start_date```|date|not null|
+|```end_date```|date|not null|
+|```user_id```|integer|not null, indexed|
 |```created_at```|datetime|not null|
+|```updated_at```|datetime|not null|

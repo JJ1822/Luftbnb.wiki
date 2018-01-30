@@ -6,7 +6,6 @@
 |```first name```|string|not null|
 |```last name```|string|
 |```email```|string|not null, unique|
-|```img_url```|string|not null|
 |```password_digest```|string|not null|
 |```session_token```|string|not null, unique, indexed|
 |```created_at```|datetime|not null|
@@ -20,6 +19,7 @@
 |```city```|string|not null|
 |```state```|string|not null|
 |```zipcode```|integer|not null|
+|```country```|string|not null|
 |```name```|string|not null|
 |```room_type```|string|not null|
 |```price```|integer|not null|
@@ -44,3 +44,11 @@
 |```author_id```|integer|not null, indexed|
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
+# Rentals
+
+|**Column Name**|**Data Type**|**Details**|
+|---|---|---|
+|```id```|integer|not null, primary key|
+|```spot_id```|integer|not null, indexed|
+|```author_id```|integer|not null, indexed|
+|```created_at```|datetime|not null|

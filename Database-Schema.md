@@ -18,7 +18,7 @@
 |```latitude```|integer|not null|
 |```longitude```|integer|not null|
 |```room_type```|string|not null|
-|```price```|integer|not null|
+|```price_per_day```|integer|not null|
 |```description```|string|not null|
 |```amenities```|string|not null|
 |```num_guests```|integer|not null|

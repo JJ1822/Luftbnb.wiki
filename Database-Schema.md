@@ -24,7 +24,6 @@
 |```num_guests```|integer|not null|
 |```num_beds```|integer|not null|
 |```num_bedrooms```|integer|not null|
-|```num_guest```|integer|not null|
 |```img_url```|string|not null|
 |```user_id```|integer|not null, indexed|
 |```created_at```|datetime|not null|

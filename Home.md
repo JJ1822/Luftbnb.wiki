@@ -1,5 +1,7 @@
 Welcome to the Luftbnb wiki!
 
+[Luftbnb live version](https://luftbnb.herokuapp.com/#/)
+
 # Luftbnb Design Documents
 
 * [MVP List](https://github.com/JJ1822/Luftbnb/wiki/MVP-List)

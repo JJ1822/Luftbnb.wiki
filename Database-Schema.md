@@ -15,12 +15,8 @@
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
-|```address```|string|not null|
-|```city```|string|not null|
-|```state```|string|not null|
-|```zipcode```|integer|not null|
-|```country```|string|not null|
-|```name```|string|not null|
+|```latitude```|integer|not null|
+|```longitude```|integer|not null|
 |```room_type```|string|not null|
 |```price```|integer|not null|
 |```description```|string|not null|
